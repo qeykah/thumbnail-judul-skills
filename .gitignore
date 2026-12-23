@@ -1,0 +1,36 @@
+# Sistem operasi
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Berkas sementara desain dan ekspor mentah
+*.tmp
+*.bak
+draft-*.png
+draft-*.jpg
+draft-*.jpeg
+exports/raw/
+exports/tmp/
+
+# Rahasia dan konfigurasi lokal
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+token.json
+secrets/
+
+# Dependensi dan hasil bangun bila kelak ada alat bantu
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
