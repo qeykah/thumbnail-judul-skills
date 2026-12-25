@@ -79,3 +79,11 @@ Paket ini adalah panduan kreatif dan QC. Paket ini tidak menjamin jumlah klik, t
 ## Lisensi Penggunaan Internal
 
 Gunakan dan adaptasi isi repo ini untuk kebutuhan produksi Anda. Saat membagikan ulang pastikan tidak ada data pribadi, kata sandi, token, atau aset berhak cipta yang ikut terbawa.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Repo ini sekarang punya `panduan/pendukung-animasi-visual-3d.md`.
+Panduan itu adaptasi metode anime.js dan react-spring dan PixiJS dan p5.js dan D3 untuk pratinjau gerak dan uji keterbacaan thumbnail.
+Panduan membantu agent memilih library untuk gerakan halus dan partikel dan simulasi dan visual data dan lapisan kedalaman pseudo 3D.
+Kode repo asing tidak dijalankan dan tidak disalin.
+Lisensi tiap library wajib dicek ulang sebelum dipakai.

@@ -165,3 +165,13 @@ QC:
 - Dilarang mengarang alamat lokal, testimoni, angka hasil, atau klaim peringkat.
 - Dilarang meminta kata sandi atau token lewat chat.
 - Dilarang mengklaim paket pasti viral atau pasti menaikkan klik.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Baca `panduan/pendukung-animasi-visual-3d.md` bila tugas butuh gerakan halus atau partikel atau lapisan kedalaman pseudo 3D atau simulasi atau visual data.
+Fokus repo ini adalah pratinjau gerak dan uji keterbacaan thumbnail.
+Urutan pilihan awalnya adalah p5.js lalu anime.js lalu D3.
+Kelima library pendukungnya adalah anime.js dan react-spring dan PixiJS dan p5.js dan D3.
+Library itu bukan mesin model 3D sejati dan agent wajib jujur soal batas pseudo 3D.
+Jangan menjalankan atau menyalin kode repo asing dan cek lisensi sebelum memakai library.
+Thumbnail akhir tetap wajib terbaca sebagai gambar diam ukuran kecil. Jangan menjanjikan klik atau memakai wajah dan klaim menyesatkan.
